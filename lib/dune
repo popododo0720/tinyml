@@ -1,2 +1,3 @@
 (library
- (name tinyml))
+ (name tinyml)
+ (libraries core unboxed.float_u parallel))

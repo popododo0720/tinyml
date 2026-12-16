@@ -1,4 +1,12 @@
 (executable
  (public_name tinyml)
  (name main)
- (libraries tinyml))
+ (libraries tinyml core))
+
+(executable
+ (name bench)
+ (libraries tinyml core))
+
+(executable
+ (name bench7)
+ (libraries tinyml core unboxed.float_u parallel parallel.scheduler))
